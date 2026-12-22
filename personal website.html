@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daniella’s Space | Design. Create. Inspire.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ===== NAVIGATION BAR ===== -->
+  <header class="topbar">
+    <div class="nav">
+      <a class="brand" href="#home">DANIELLA<small>DESIGN · CREATE · INSPIRE</small></a>
+      <button class="menu" id="menuBtn" aria-label="Toggle navigation">Menu ☰</button>
+      <nav class="navlinks" id="navlinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#work">Projects</a>
+        <a href="#diaries">Blog</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="home">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <span class="kicker">A little space on the internet</span>
+          <h1>hi, I’m <em>Daniella!</em></h1>
+          <p>Industrial Engineer in progress. Designer by heart. Creator by choice. This is where I collect the things I’m learning, making, loving, and becoming along the way.</p>
+          <a class="btn" href="#work">View my work</a>
+        </div>
+        <div class="hero-photo">
+          <img src="images/daniella-among-flowers.jpg" alt="Daniella among flowers">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WHAT I DO ===== -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">A little bit of everything</span>
+          <h2>What I Do</h2>
+          <p>Different interests, one little space to document the journey.</p>
+        </div>
+        <div class="what-grid">
+          <a class="what" href="#engineering"><span class="kicker">01 / Learn</span><h3>Engineering Diaries</h3><p>IE life, research, CAD practice, and lessons along the way.</p></a>
+          <a class="what" href="#work"><span class="kicker">02 / Create</span><h3>Design Projects</h3><p>3D models, product concepts, and creative experiments.</p></a>
+          <a class="what" href="#creator"><span class="kicker">03 / Share</span><h3>Creator Diaries</h3><p>Beauty, fashion, tech UGC, and the process of creating.</p></a>
+          <a class="what" href="#girl-talks"><span class="kicker">04 / Grow</span><h3>Girl Talks</h3><p>Soft reminders, confidence, and becoming who I want to be.</p></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section soft" id="about">
+      <div class="wrap about-grid">
+        <img src="images/daniella-portrait.jpg" alt="Daniella portrait">
+        <div>
+          <span class="kicker">A little introduction</span>
+          <h2>Getting to know me</h2>
+          <p>I’m Daniella, an Industrial Engineering student with a love for design, creativity, and documenting the little moments in life. I enjoy learning new tools, exploring product ideas, creating content, and finding beauty in everyday routines.</p>
+          <p>This website brings those interests together: a growing portfolio, an engineering journal, a creator corner, and a place for the thoughts and small milestones that make up the journey.</p>
+          <p><em>One girl, many dreams, one little space to document them.</em></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS (portfolio with filter buttons) ===== -->
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">Selected practice &amp; concepts</span>
+          <h2>View My Work</h2>
+          <p>A collection of CAD models, 3D practice, and product design explorations.</p>
+        </div>
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="3d model">3D Models</button>
+          <button class="filter" data-filter="product design">Product Design</button>
+          <button class="filter" data-filter="mechanical model">Mechanical Models</button>
+        </div>
+        <div class="grid" id="portfolio">
+          <article class="card">
+            <div class="thumb"><img src="images/apple-logo.png" alt="Apple logo" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">3D MODEL</span>
+              <h3>Apple logo</h3>
+              <p>A rendered 3D modeling practice project.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/circular-product-form.png" alt="Circular product form" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">3D MODEL</span>
+              <h3>Circular product form</h3>
+              <p>A smooth, rounded 3D form study.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/textured-cylindrical-form.png" alt="Textured cylindrical form" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">3D MODEL</span>
+              <h3>Textured cylindrical form</h3>
+              <p>A transparent-looking cylindrical modeling study.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/modern-chair-concept.png" alt="Modern chair concept" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">PRODUCT DESIGN</span>
+              <h3>Modern chair concept</h3>
+              <p>A simple chair model exploring form and structure.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/round-seat-chair.png" alt="Round-seat chair" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">PRODUCT DESIGN</span>
+              <h3>Round-seat chair</h3>
+              <p>A chair concept with a rounded seat and curved back.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/helical-gear-component.png" alt="Helical gear component" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">MECHANICAL MODEL</span>
+              <h3>Helical gear component</h3>
+              <p>A mechanical gear modeling exercise.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/spur-gear-component.png" alt="Spur gear component" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">MECHANICAL MODEL</span>
+              <h3>Spur gear component</h3>
+              <p>A gear model focused on teeth and central geometry.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/chess-knight.png" alt="Chess knight" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">3D MODEL</span>
+              <h3>Chess knight</h3>
+              <p>A chess-piece modeling exercise.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/pink-flower-desk-piece.png" alt="Pink flower desk piece" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">PRODUCT DESIGN</span>
+              <h3>Pink flower desk piece</h3>
+              <p>A decorative flower-inspired 3D concept.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/pen-model.png" alt="Pen model" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">PRODUCT DESIGN</span>
+              <h3>Pen model</h3>
+              <p>A small product modeling exercise.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/wooden-table-concept.png" alt="Wooden table concept" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">PRODUCT DESIGN</span>
+              <h3>Wooden table concept</h3>
+              <p>A table design with a contrasting river-style center.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/automatic-boat-concept.png" alt="Automatic boat concept" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">PRODUCT DESIGN</span>
+              <h3>Automatic boat concept</h3>
+              <p>A boat concept included in a personal AutoCAD learning project.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/pill-organizer-concept.png" alt="Pill organizer concept" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">PRODUCT DESIGN</span>
+              <h3>Pill organizer concept</h3>
+              <p>A small organizer/product concept.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ENGINEERING DIARIES ===== -->
+    <section class="section soft" id="engineering">
+      <div class="wrap">
+        <div class="banner">
+          <span class="kicker">Learning by doing</span>
+          <h2>Engineering Diaries</h2>
+          <p>Notes from my Industrial Engineering journey, research work, technical practice, and the projects that help me grow.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <div class="thumb"><img src="images/research-school-little-victories.png" alt="Research, school &amp; little victories" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">RESEARCH &amp; STUDENT LIFE</span>
+              <h3>Research, school &amp; little victories</h3>
+              <p>Research defense preparation, school activities, a dean’s lister recognition, and everyday student moments.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/learning-3d-design-tools.png" alt="Learning 3D design tools" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">CAD LEARNING</span>
+              <h3>Learning 3D design tools</h3>
+              <p>Self-directed practice in CAD and 3D modeling, including learning SketchUp and exploring Blender.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/wooden-table-concept.png" alt="Building ideas into models" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">PRODUCT DESIGN</span>
+              <h3>Building ideas into models</h3>
+              <p>Product and design explorations, from a SketchUp table to an AutoCAD candle holder.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/automatic-boat-concept.png" alt="Automatic boat concept" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">AUTOCAD PROJECT</span>
+              <h3>Automatic boat concept</h3>
+              <p>A boat concept created as part of an AutoCAD learning project.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/basic-occupational-safety-and-health.png" alt="Basic Occupational Safety and Health" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">CERTIFICATE</span>
+              <h3>Basic Occupational Safety and Health</h3>
+              <p>Certificate documenting completion of a 10-hour Basic Occupational Safety and Health training with Safety Officer 1 training.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/introduction-to-modern-ai.png" alt="Introduction to Modern AI" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">CERTIFICATE</span>
+              <h3>Introduction to Modern AI</h3>
+              <p>A certificate for completing an Introduction to Modern AI course.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CREATOR DIARIES ===== -->
+    <section class="section" id="creator">
+      <div class="wrap">
+        <div class="banner">
+          <span class="kicker">Making &amp; sharing</span>
+          <h2>Creator Diaries</h2>
+          <p>Beauty and fashion finds, tech features, everyday vlogs, and the creative process behind the content.</p>
+        </div>
+        <div class="section-head">
+          <h2>Beauty, Fashion &amp; Tech</h2>
+          <p>Content samples and product moments, organized by what each video features.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <div class="thumb"><img src="images/room-reset-with-huawei-earbuds.jpg" alt="Room reset with Huawei earbuds" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">TECH UGC</span>
+              <h3>Room reset with Huawei earbuds</h3>
+              <p>A sample tech UGC concept showing a room-cleaning reset with Huawei earbuds.</p>
+              <a class="textlink" href="https://www.instagram.com/p/Db3GoBRB5SX/" target="_blank" rel="noopener">View original ↗</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/the-pieces-i-never-skip.png" alt="The pieces I never skip" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">BEAUTY UGC</span>
+              <h3>The pieces I never skip</h3>
+              <p>A look at the products used for an everyday makeup routine.</p>
+              <a class="textlink" href="https://www.instagram.com/p/DboIde3Adm4/" target="_blank" rel="noopener">View original ↗</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/shoes-i-m-loving-lately.png" alt="Shoes I’m loving lately" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">FASHION UGC</span>
+              <h3>Shoes I’m loving lately</h3>
+              <p>A fashion UGC sample featuring Puma shoes and personal style.</p>
+              <a class="textlink" href="https://www.instagram.com/p/DcVjiw1BLML/" target="_blank" rel="noopener">View original ↗</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/a-little-beauty-moment.png" alt="A little beauty moment" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">BEAUTY UGC</span>
+              <h3>A little beauty moment</h3>
+              <p>A beauty UGC sample featuring Flower Knows.</p>
+              <a class="textlink" href="https://www.instagram.com/p/DcVjiw1BLML/" target="_blank" rel="noopener">View original ↗</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/grwm-full-face-full-fit.png" alt="GRWM: full face, full fit" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">BEAUTY</span>
+              <h3>GRWM: full face, full fit</h3>
+              <p>A beauty vlog showing the products used in a get-ready-with-me routine.</p>
+              <a class="textlink" href="https://www.tiktok.com/@daniellagcreates/video/7667257001273068820" target="_blank" rel="noopener">View original ↗</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/my-pink-tech-setup.png" alt="My pink tech setup" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">TECH UGC</span>
+              <h3>My pink tech setup</h3>
+              <p>A sample tech UGC concept featuring a pink setup and tech accessories.</p>
+              <a class="textlink" href="https://www.tiktok.com/@daniellagcreates/video/7669289331730828564" target="_blank" rel="noopener">View original ↗</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/a-dior-beauty-feature.png" alt="A Dior beauty feature" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">BEAUTY UGC</span>
+              <h3>A Dior beauty feature</h3>
+              <p>A beauty UGC sample featuring Dior beauty products.</p>
+              <a class="textlink" href="https://www.tiktok.com/@daniellagcreates/video/7658581702805048596" target="_blank" rel="noopener">View original ↗</a>
+            </div>
+          </article>
+        </div>
+        <div class="section-head" style="margin-top:55px">
+          <h2>Behind the Content</h2>
+          <p>Filming setups, creator routines, and the work that happens before a post goes live.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <div class="thumb"><img src="images/filming-in-the-morning-light.png" alt="Filming in the morning light" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">CREATOR DIARIES</span>
+              <h3>Filming in the morning light</h3>
+              <p>A behind-the-scenes look at the setup before editing, filmed to make use of soft morning light.</p>
+              <a class="textlink" href="https://www.tiktok.com/@daniellagcreates/video/7664892970079997205" target="_blank" rel="noopener">View original ↗</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/learning-3d-design-tools.png" alt="Teaching myself 3D design" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">CREATOR / TECH</span>
+              <h3>Teaching myself 3D design</h3>
+              <p>A self-learning journey through SketchUp tutorials, with an interest in exploring Blender and creative technology.</p>
+              <a class="textlink" href="https://www.instagram.com/p/DbxPe9ABJFX/" target="_blank" rel="noopener">View original ↗</a>
+            </div>
+          </article>
+        </div>
+        <div class="section-head" style="margin-top:55px">
+          <h2>My YouTube Vlogs</h2>
+          <p>Longer videos that bring together everyday life, creative projects, and student experiences.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <div class="thumb"><img src="images/research-school-little-victories.png" alt="Little scenes from my life" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">LIFESTYLE VLOG</span>
+              <h3>Little scenes from my life</h3>
+              <p>A gentle collection of everyday moments: outfits, school, family time, cafés, AutoCAD, Blender learning, and creative projects.</p>
+              <a class="textlink" href="https://youtu.be/RVvCSjfyguM" target="_blank" rel="noopener">View original ↗</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/soft-days-small-wins.png" alt="Soft days &amp; small wins" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">ENGINEERING &amp; LIFESTYLE</span>
+              <h3>Soft days &amp; small wins</h3>
+              <p>A look at outfits, a dean’s lister recognition, research work, research defense preparation, a forklift toy car assembly, and small everyday moments.</p>
+              <a class="textlink" href="https://youtu.be/8neYgUYP8Qc" target="_blank" rel="noopener">View original ↗</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/soft-growth-research-flowers-caf-s-littl.png" alt="Soft growth: research, flowers, cafés &amp; little victories" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">ENGINEERING &amp; SOFT DAYS</span>
+              <h3>Soft growth: research, flowers, cafés &amp; little victories</h3>
+              <p>A vlog about the final research defense, celebrating, visiting a flower shop and art space, cafés, a cinema date, passing a driving test, editing practice, building a SketchUp table, and making an AutoCAD candle holder.</p>
+              <a class="textlink" href="https://youtu.be/2KOHwtAEI6M" target="_blank" rel="noopener">View original ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== GIRL TALKS ===== -->
+    <section class="section soft" id="girl-talks">
+      <div class="wrap">
+        <div class="banner">
+          <span class="kicker">A note to myself &amp; to you</span>
+          <h2>Girl Talks</h2>
+          <p>Little reminders about starting before you feel ready, growing at your own pace, and being your own cheerleader.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <div class="thumb"><img src="images/you-don-t-need-permission-to-start.png" alt="You don’t need permission to start" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">A LITTLE REMINDER</span>
+              <h3>You don’t need permission to start</h3>
+              <p>Whatever you have been putting off, you can begin before everything feels perfectly ready.</p>
+              <a class="textlink" href="https://www.tiktok.com/@daniellagcreates/video/7666311505532570901" target="_blank" rel="noopener">View original ↗</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/make-room-for-little-moments.png" alt="Make room for little moments" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">SOFT DAYS</span>
+              <h3>Make room for little moments</h3>
+              <p>Café visits, quiet routines, and small experiences can be part of a full and meaningful life.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/shoes-i-m-loving-lately.png" alt="Growing into your own style" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">BECOMING HER</span>
+              <h3>Growing into your own style</h3>
+              <p>Personal style can change as you learn more about the person you want to become.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== BLOG / LITTLE SCENES ===== -->
+    <section class="section" id="diaries">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">From the camera roll</span>
+          <h2>Little Scenes From My Life</h2>
+          <p>A mix of school, creativity, outfits, cafés, family, and the everyday moments in between.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <div class="thumb"><img src="images/research-school-little-victories.png" alt="Little scenes from my life" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">LIFESTYLE VLOG</span>
+              <h3>Little scenes from my life</h3>
+              <p>A gentle collection of everyday moments: outfits, school, family time, cafés, AutoCAD, Blender learning, and creative projects.</p>
+              <a class="textlink" href="https://youtu.be/RVvCSjfyguM" target="_blank" rel="noopener">View original ↗</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/soft-days-small-wins.png" alt="Soft days &amp; small wins" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">ENGINEERING &amp; LIFESTYLE</span>
+              <h3>Soft days &amp; small wins</h3>
+              <p>A look at outfits, a dean’s lister recognition, research work, research defense preparation, a forklift toy car assembly, and small everyday moments.</p>
+              <a class="textlink" href="https://youtu.be/8neYgUYP8Qc" target="_blank" rel="noopener">View original ↗</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="images/soft-growth-research-flowers-caf-s-littl.png" alt="Soft growth: research, flowers, cafés &amp; little victories" loading="lazy"></div>
+            <div class="cardbody">
+              <span class="eyebrow">ENGINEERING &amp; SOFT DAYS</span>
+              <h3>Soft growth: research, flowers, cafés &amp; little victories</h3>
+              <p>A vlog about the final research defense, celebrating, visiting a flower shop and art space, cafés, a cinema date, passing a driving test, editing practice, building a SketchUp table, and making an AutoCAD candle holder.</p>
+              <a class="textlink" href="https://youtu.be/2KOHwtAEI6M" target="_blank" rel="noopener">View original ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+      <span class="kicker">Let’s connect!</span>
+      <h2>Thank you for being here ♡</h2>
+      <p style="color:#8e7c83">For collaborations, creative projects, or simply saying hello.</p>
+      <div class="socials">
+        <a href="https://www.instagram.com/ellaphroditechic/" target="_blank" rel="noopener">Instagram ↗</a>
+        <a href="https://www.tiktok.com/@daniellagcreates" target="_blank" rel="noopener">TikTok ↗</a>
+        <a href="https://www.youtube.com/@daniellagomez4268" target="_blank" rel="noopener">YouTube ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    © 2026 Daniella’s Space · Built with passion
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
